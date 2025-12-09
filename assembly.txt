@@ -1,0 +1,16 @@
+D=M
+@row
+@row
+D=M
+@lowerleft
+D=D-M
+@LOOP
+D;JGT
+@row
+D=M
+@col
+@i
+1;JMP
+!D;JMP
+D&M;JNE
+2;JGT
