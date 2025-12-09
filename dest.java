@@ -1,5 +1,3 @@
-package cps360;
-
 public class dest {
 	private String binary;
 	private String assembly;

@@ -1,5 +1,3 @@
-package cps360;
-
 public class cInstruction {
 	private static comp Comp = new comp();
 	private static dest Dest = new dest();

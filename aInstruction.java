@@ -1,5 +1,3 @@
-package cps360;
-
 import java.util.HashMap;
 import java.util.Map;
 

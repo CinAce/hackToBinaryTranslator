@@ -13,17 +13,14 @@ This assembler reads Hack assembly code from a file and outputs the correspondin
 ## Project Structure
 
 ```
-cps360/
+hackToBinaryTranslator/
 ├── assembly.txt          # Input file containing Hack assembly code
-├── src/
-│   └── cps360/
-│       ├── Main.java           # Main program entry point
-│       ├── aInstruction.java   # Handles A-instruction translation
-│       ├── cInstruction.java   # Handles C-instruction translation
-│       ├── comp.java           # Translates computation mnemonics
-│       ├── dest.java           # Translates destination mnemonics
-│       └── jump.java           # Translates jump mnemonics
-└── bin/                  # Compiled class files (generated)
+├── Main.java             # Main program entry point
+├── aInstruction.java     # Handles A-instruction translation
+├── cInstruction.java     # Handles C-instruction translation
+├── comp.java             # Translates computation mnemonics
+├── dest.java             # Translates destination mnemonics
+└── jump.java             # Translates jump mnemonics
 ```
 
 ## How It Works
@@ -98,18 +95,18 @@ M=M+1
 Navigate to the project directory and compile all source files:
 
 ```bash
-cd /Users/ace/eclipse-workspace/cps360
-javac src/cps360/*.java -d bin
+cd hackToBinaryTranslator
+javac *.java
 ```
 
-This compiles all `.java` files in the `src/cps360/` directory and places the compiled `.class` files in the `bin/` directory.
+This compiles all `.java` files in the directory.
 
 ### Step 3: Run the Assembler
 
 Execute the main program:
 
 ```bash
-java -cp bin cps360.Main
+java Main
 ```
 
 ### Step 4: View the Output
@@ -167,10 +164,9 @@ M=D+1: 1110011111001000
 
 ## Troubleshooting
 
-**Error: "Could not find or load main class cps360.Main"**
-- Ensure you compiled with `-d bin` flag
-- Verify you're running from the project root directory
-- Check that the classpath points to `bin`
+**Error: "Could not find or load main class Main"**
+- Ensure you compiled all `.java` files with `javac *.java`
+- Verify you're running from the project directory
 
 **FileNotFoundException for assembly.txt**
 - Ensure `assembly.txt` exists in the project root directory
